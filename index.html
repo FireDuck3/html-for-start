@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML для старту · INTITA</title>
+</head>
+<body>
+
+  <header id="top">
+    <p><strong>INTITA</strong></p>
+    <nav aria-label="Головна навігація">
+      <ul>
+        <li><a href="#about">Про курс</a></li>
+        <li><a href="#program">Програма</a></li>
+        <li><a href="#audience">Для кого</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>HTML для старту</h1>
+    <p>
+      Це короткий курс для тих, хто хоче створити <strong>свою першу вебсторінку</strong>.
+      За чотири уроки ви пройдете шлях від порожнього файлу до готового лендінгу.
+      Починаємо <em>з нуля</em>: попередній досвід не потрібен.
+    </p>
+    <a href="#about">
+      <img src="images/cover.svg" width="640" height="320"
+           alt="Обкладинка курсу «HTML для старту»: перейти до секції «Про курс»">
+    </a>
+
+    <section id="about">
+      <h2>Про курс</h2>
+      <p>
+        HTML — це мова розмітки, з якої починається кожен сайт. Вона пояснює браузеру,
+        де на сторінці заголовок, де абзац, а де посилання.
+      </p>
+      <p>
+        На курсі ми не заучуємо теги напам’ять, а вчимося обирати їх <em>за змістом</em>.
+        Кожен урок завершується невеликою практикою.
+      </p>
+      <h3>Переваги курсу</h3>
+      <ul>
+        <li>Прості пояснення без зайвої теорії</li>
+        <li>Практика на кожному уроці</li>
+        <li>Готова власна сторінка наприкінці курсу</li>
+      </ul>
+    </section>
+
+    <section id="program">
+      <h2>Програма</h2>
+      <ol>
+        <li>Документ: DOCTYPE, head і body</li>
+        <li>Текст: заголовки, абзаци та списки</li>
+        <li>Картинки й посилання</li>
+        <li>
+          Семантика: структура сторінки
+          <p>Що зробимо на уроці:</p>
+          <ul>
+            <li>поділимо сторінку на header, main і footer</li>
+            <li>додамо навігацію з якорями</li>
+            <li>оформимо картку викладача через article</li>
+          </ul>
+        </li>
+      </ol>
+      <figure>
+        <img src="images/structure.svg" width="480" height="320"
+             alt="Схема сторінки: згори header з nav, нижче main із section та article, унизу footer">
+        <figcaption>Семантична структура сторінки, яку ми зберемо на четвертому уроці</figcaption>
+      </figure>
+    </section>
+
+    <section id="audience">
+      <h2>Для кого</h2>
+      <p>Курс підійде, якщо ви:</p>
+      <ul>
+        <li>ніколи не писали код і хочете спробувати</li>
+        <li>плануєте вивчати CSS та JavaScript і шукаєте, з чого почати</li>
+        <li>працюєте з сайтами й хочете розуміти їхню будову</li>
+      </ul>
+    </section>
+
+    <article id="teacher">
+      <h2>Данило Формос</h2>
+      <p>
+        Викладач курсу «HTML для старту». Пояснює складне простими словами
+        й переконаний, що найкраще вчитися на власних проєктах.
+      </p>
+      <p>
+        Радить тримати під рукою
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">довідник з HTML на MDN (англійською, відкриється в новій вкладці)</a>.
+      </p>
+    </article>
+
+    <aside>
+      <p><strong>Tip:</strong> Спочатку сенс тегів, потім стилі.</p>
+    </aside>
+
+    <section id="contacts">
+      <h2>Контакти</h2>
+      <p>Маєте запитання про курс? Напишіть нам: <a href="mailto:course@example.com">course@example.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 INTITA</p>
+    <p><a href="#top">Нагору</a></p>
+  </footer>
+
+</body>
+</html>
